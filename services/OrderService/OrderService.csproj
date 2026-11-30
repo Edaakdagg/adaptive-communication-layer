@@ -2,6 +2,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Shared.Contracts\Shared.Contracts.csproj" />
+    <ProjectReference Include="..\..\core\AdaptiveLayer.Core\AdaptiveLayer.Core.csproj" />
+    <ProjectReference Include="..\..\core\AdaptiveLayer.DecisionEngine\AdaptiveLayer.DecisionEngine.csproj" />
   </ItemGroup>
 
   <ItemGroup>
